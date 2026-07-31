@@ -1,0 +1,25 @@
+[package]
+name = "conway_game_of_life"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+raylib = "5.5"
+
+[dev-dependencies]
+
+[dependencies.gif]
+version = "0.13"
+optional = true
+
+[features]
+gif-demo = ["gif"]
+
+[[bin]]
+name = "conway_game_of_life"
+path = "src/main.rs"
+
+[[bin]]
+name = "make_demo_gif"
+path = "src/bin/make_demo_gif.rs"
+required-features = ["gif-demo"]
